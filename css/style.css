@@ -349,3 +349,15 @@ form.contact-form{ display:flex; flex-direction:column; gap:14px; }
 @media (prefers-reduced-motion: reduce){
   .postit-wall .lib-card{ transition:none; }
 }
+
+/* Sticky notes in Adobe Handwriting Ernie (loaded from Adobe Fonts in index.html).
+   Until that loads, the notes fall back to Caveat. */
+.postit-wall .lib-card,
+.postit-wall .lib-card h3,
+.postit-wall .lib-card p,
+.postit-wall .lib-card a{
+  font-family:"adobe-handwriting-ernie", var(--stamp), cursive;
+}
+.postit-wall .lib-card h3{ font-size:1.9rem; font-weight:400; }
+.postit-wall .lib-card p{ font-size:1.25rem; line-height:1.35; }
+.postit-wall .lib-card a{ font-weight:400; }
