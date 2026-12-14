@@ -39,6 +39,17 @@
       <!-- Radar's own events widget for our group (group ID 547654). -->
       <script src="https://radar.squat.net/helpers/events-current.js"></script>
       <div id="radar_events">https://radar.squat.net/en/events/group/547654</div>
+      <script>
+        // If Radar's list can't load (blocked, offline or slow), show a friendly message instead of a bare web address.
+        setTimeout(function () {
+          var box = document.getElementById('radar_events');
+          if (box && !box.querySelector('.radar-event')) {
+            box.innerHTML = '<p class="radar-fallback">Our upcoming events couldn’t be loaded here. ' +
+              '<a href="https://radar.squat.net/en/amsterdam/feminist-library/events" target="_blank" rel="noopener">' +
+              'See them on Radar ↗</a></p>';
+          }
+        }, 6000);
+      </script>
 
       <p style="margin-top:18px;">
         <a class="btn alt" href="https://radar.squat.net/en/amsterdam/feminist-library/events" target="_blank" rel="noopener">
