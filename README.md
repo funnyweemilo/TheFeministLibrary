@@ -1,15 +1,15 @@
-# The Reading Room — starter website
+# The Feminist Library — starter website
 
 A static 4-page site (home, catalog, agenda, contact) styled as a library card-catalog / zine look.
 No build tools — just HTML, CSS and vanilla JS, so it's ready for GitHub Pages.
 
 ## Publishing it on GitHub Pages
 
-1. Create a new repository in your account, e.g. `reading-room-website`.
+1. Create a new repository in your account, e.g. `TheFeministLibrary`.
 2. Upload every file in this folder, keeping the same structure (`index.html` at the root, `css/`, `js/`,
    `data/`, `images/` alongside it).
 3. On GitHub: **Settings → Pages → Source → Deploy from a branch → `main` / `root`** → Save.
-4. Your site will appear at `https://YOUR-USERNAME.github.io/reading-room-website/` within a minute or two.
+4. Your site will appear at `https://YOUR-USERNAME.github.io/TheFeministLibrary/` within a minute or two.
 5. If you want a custom domain later, add it in the same Pages settings screen and add the DNS records
    GitHub gives you.
 
