@@ -298,7 +298,7 @@ form.contact-form{ display:flex; flex-direction:column; gap:14px; }
     #e6dcc6;
   padding-bottom:70px;
 }
-.postit-wall h2{ margin-bottom:34px; }
+.postit-wall{ padding-top:64px; }
 .postit-wall .card-grid{ grid-template-columns:repeat(auto-fill,minmax(250px,1fr)); gap:44px 36px; }
 
 .postit-wall .lib-card{
@@ -350,14 +350,9 @@ form.contact-form{ display:flex; flex-direction:column; gap:14px; }
   .postit-wall .lib-card{ transition:none; }
 }
 
-/* Sticky notes in Adobe Handwriting Ernie (loaded from Adobe Fonts in index.html).
-   Until that loads, the notes fall back to Caveat. */
-.postit-wall .lib-card,
-.postit-wall .lib-card h3,
-.postit-wall .lib-card p,
-.postit-wall .lib-card a{
+/* Sticky-note titles in Adobe Handwriting Ernie (loaded from Adobe Fonts in index.html).
+   Until that loads, they fall back to Caveat. Note text keeps the site's normal font. */
+.postit-wall .lib-card h3{
   font-family:"adobe-handwriting-ernie", var(--stamp), cursive;
+  font-size:1.9rem; font-weight:400;
 }
-.postit-wall .lib-card h3{ font-size:1.9rem; font-weight:400; }
-.postit-wall .lib-card p{ font-size:1.25rem; line-height:1.35; }
-.postit-wall .lib-card a{ font-weight:400; }
