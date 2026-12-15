@@ -407,3 +407,13 @@ form.contact-form{ display:flex; flex-direction:column; gap:14px; }
 .about-cols + .location-card{ margin-top:56px; }
 .radar-loading{ font-style:italic; opacity:.75; }
 #radar_events .radar-event.is-cancelled h1 a{ text-decoration:line-through; }
+
+/* Home page: buttons stacked under the "At The Feminist Library…" list */
+.btn-stack{ display:flex; flex-direction:column; align-items:flex-start; gap:12px; }
+/* three notes: sized to their text */
+.postit-wall .lib-card:nth-child(1){ width:260px; margin-top:0; }
+.postit-wall .lib-card:nth-child(2){ width:270px; margin-top:30px; }
+.postit-wall .lib-card:nth-child(3){ width:340px; margin-top:10px; }
+@media (max-width:640px){
+  .postit-wall .lib-card:nth-child(n){ width:100%; max-width:360px; margin-top:0; }
+}
