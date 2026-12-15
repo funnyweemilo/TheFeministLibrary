@@ -405,3 +405,5 @@ form.contact-form{ display:flex; flex-direction:column; gap:14px; }
   .about-cols{ grid-template-columns:1fr; }
 }
 .about-cols + .location-card{ margin-top:56px; }
+.radar-loading{ font-style:italic; opacity:.75; }
+#radar_events .radar-event.is-cancelled h1 a{ text-decoration:line-through; }
