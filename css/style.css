@@ -370,3 +370,17 @@ form.contact-form{ display:flex; flex-direction:column; gap:14px; }
 @media (max-width:640px){
   .postit-wall .lib-card:nth-child(n){ width:100%; max-width:360px; margin-top:0; }
 }
+
+/* Logo stamped over the right side of the Visit us box, running over its border */
+.location-card .stamp{
+  position:absolute; right:-62px; top:38%;
+  width:260px; height:auto;
+  transform:translateY(-50%) rotate(45deg);
+  mix-blend-mode:multiply;
+  opacity:.9;
+  pointer-events:none;
+}
+@media (max-width:640px){
+  .location-card{ padding-right:90px; }
+  .location-card .stamp{ width:120px; right:-14px; }
+}
